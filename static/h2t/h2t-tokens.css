@@ -1,0 +1,202 @@
+/* H2T Design System 1.0 — reusable tokens, no reset or external dependencies.
+ * Apply data-h2t-project="restaurant|garden|code|store|core" and
+ * data-h2t-theme="light|dark" to the same root/scope.
+ * Craft method: unslop by Damir Sokolovsky (@heydamir), CC BY 4.0.
+ * https://heydamir.design/unslop
+ */
+
+:root, [data-h2t-theme] {
+  --h2t-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --h2t-font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --h2t-font-size-meta: 0.75rem;
+  --h2t-font-size-control: 0.875rem;
+  --h2t-font-size-body: 1rem;
+  --h2t-font-size-section: 1.25rem;
+  --h2t-font-size-title: 1.75rem;
+  --h2t-font-size-display: 2.5rem;
+  --h2t-line-height-body: 1.5;
+  --h2t-line-height-heading: 1.2;
+  --h2t-weight-regular: 400;
+  --h2t-weight-medium: 500;
+  --h2t-weight-emphasis: 600;
+  --h2t-touch-target: 2.75rem;
+  --h2t-control-height: 2.75rem;
+  --h2t-sidebar-width: 15rem;
+  --h2t-topbar-height: 3.75rem;
+  --h2t-content-max: 96rem;
+  --h2t-page-gutter: 2rem;
+  --h2t-page-gutter-mobile: 1rem;
+  --h2t-radius-small: 0.25rem;
+  --h2t-radius-control: 0.5rem;
+  --h2t-radius-card: 0.75rem;
+  --h2t-radius-panel: 1rem;
+  --h2t-focus-width: 2px;
+  --h2t-focus-offset: 3px;
+  --h2t-ease: cubic-bezier(.22, 1, .36, 1);
+  --h2t-duration-feedback: 150ms;
+  --h2t-duration-enter: 220ms;
+  --h2t-duration-state: 900ms;
+  --h2t-motion-enabled: 1;
+  --h2t-space-0: 0;
+  --h2t-space-1: 0.25rem;
+  --h2t-space-2: 0.5rem;
+  --h2t-space-3: 0.75rem;
+  --h2t-space-4: 1rem;
+  --h2t-space-5: 1.25rem;
+  --h2t-space-6: 1.5rem;
+  --h2t-space-8: 2rem;
+  --h2t-space-10: 2.5rem;
+  --h2t-space-12: 3rem;
+  --h2t-space-16: 4rem;
+  --h2t-space-24: 6rem;
+  --h2t-space-32: 8rem;
+}
+
+:root, [data-h2t-theme="light"] {
+  --h2t-background: #FAFAFA;
+  --h2t-surface: #FFFFFF;
+  --h2t-raised: #F4F4F5;
+  --h2t-hover: #EEEEEF;
+  --h2t-text: #202023;
+  --h2t-text-secondary: #535359;
+  --h2t-text-muted: #6B6B71;
+  --h2t-border: #E5E5E7;
+  --h2t-border-control: #888892;
+  --h2t-primary: #252529;
+  --h2t-primary-hover: #3D3D43;
+  --h2t-on-primary: #FFFFFF;
+  --h2t-success: #226C47;
+  --h2t-success-soft: #E8F4ED;
+  --h2t-warning: #805B13;
+  --h2t-warning-soft: #FCF5E5;
+  --h2t-danger: #A93535;
+  --h2t-danger-soft: #FCEDED;
+  --h2t-info: #3158A6;
+  --h2t-info-soft: #EEF3FB;
+  --h2t-shadow: 0 8px 24px #0000000F;
+  --h2t-accent: #5B4FC7;
+  --h2t-accent-hover: #493EB0;
+  --h2t-accent-soft: #F2F0FB;
+  --h2t-accent-ink: #4E42B3;
+  --h2t-on-accent: #FFFFFF;
+}
+
+[data-h2t-project="core"] {
+  --h2t-accent: #5B4FC7;
+  --h2t-accent-hover: #493EB0;
+  --h2t-accent-soft: #F2F0FB;
+  --h2t-accent-ink: #4E42B3;
+  --h2t-on-accent: #FFFFFF;
+}
+
+[data-h2t-project="restaurant"] {
+  --h2t-accent: #9A431C;
+  --h2t-accent-hover: #803616;
+  --h2t-accent-soft: #FFF0E8;
+  --h2t-accent-ink: #803616;
+  --h2t-on-accent: #FFFFFF;
+}
+
+[data-h2t-project="garden"] {
+  --h2t-accent: #246747;
+  --h2t-accent-hover: #1C5439;
+  --h2t-accent-soft: #E9F3ED;
+  --h2t-accent-ink: #1C5439;
+  --h2t-on-accent: #FFFFFF;
+}
+
+[data-h2t-project="code"] {
+  --h2t-accent: #5B4FC7;
+  --h2t-accent-hover: #493EB0;
+  --h2t-accent-soft: #F2F0FB;
+  --h2t-accent-ink: #4E42B3;
+  --h2t-on-accent: #FFFFFF;
+}
+
+[data-h2t-project="store"] {
+  --h2t-accent: #315D99;
+  --h2t-accent-hover: #264D83;
+  --h2t-accent-soft: #ECF2FA;
+  --h2t-accent-ink: #264D83;
+  --h2t-on-accent: #FFFFFF;
+}
+
+[data-h2t-theme="dark"] {
+  --h2t-background: #151517;
+  --h2t-surface: #1C1C1F;
+  --h2t-raised: #242427;
+  --h2t-hover: #2C2C30;
+  --h2t-text: #EEEEEF;
+  --h2t-text-secondary: #B8B8BE;
+  --h2t-text-muted: #96969D;
+  --h2t-border: #303034;
+  --h2t-border-control: #777781;
+  --h2t-primary: #E9E9EB;
+  --h2t-primary-hover: #FFFFFF;
+  --h2t-on-primary: #202023;
+  --h2t-success: #8FD0AA;
+  --h2t-success-soft: #1F3126;
+  --h2t-warning: #E4C789;
+  --h2t-warning-soft: #332D20;
+  --h2t-danger: #EEA4A4;
+  --h2t-danger-soft: #3A2526;
+  --h2t-info: #A9BFEF;
+  --h2t-info-soft: #242D40;
+  --h2t-shadow: 0 8px 24px #00000020;
+  --h2t-accent: #B8AAFA;
+  --h2t-accent-hover: #CDC2FF;
+  --h2t-accent-soft: #2C2938;
+  --h2t-accent-ink: #C5B9FC;
+  --h2t-on-accent: #211D32;
+}
+
+[data-h2t-theme="dark"][data-h2t-project="core"] {
+  --h2t-accent: #B8AAFA;
+  --h2t-accent-hover: #CDC2FF;
+  --h2t-accent-soft: #2C2938;
+  --h2t-accent-ink: #C5B9FC;
+  --h2t-on-accent: #211D32;
+}
+
+[data-h2t-theme="dark"][data-h2t-project="restaurant"] {
+  --h2t-accent: #F3B994;
+  --h2t-accent-hover: #FFD1B3;
+  --h2t-accent-soft: #36271F;
+  --h2t-accent-ink: #F7C8AC;
+  --h2t-on-accent: #2C1A10;
+}
+
+[data-h2t-theme="dark"][data-h2t-project="garden"] {
+  --h2t-accent: #92D2AD;
+  --h2t-accent-hover: #ACE4C4;
+  --h2t-accent-soft: #1E3027;
+  --h2t-accent-ink: #A8DFBF;
+  --h2t-on-accent: #12291E;
+}
+
+[data-h2t-theme="dark"][data-h2t-project="code"] {
+  --h2t-accent: #B8AAFA;
+  --h2t-accent-hover: #CDC2FF;
+  --h2t-accent-soft: #2C2938;
+  --h2t-accent-ink: #C5B9FC;
+  --h2t-on-accent: #211D32;
+}
+
+[data-h2t-theme="dark"][data-h2t-project="store"] {
+  --h2t-accent: #A7C4ED;
+  --h2t-accent-hover: #C5D8F5;
+  --h2t-accent-soft: #233044;
+  --h2t-accent-ink: #BDD2F0;
+  --h2t-on-accent: #16243A;
+}
+
+/* Consumers must also disable literal keyframes/SMIL in their components.
+ * Changing tokens alone cannot stop an animation with hard-coded timing. */
+@media (prefers-reduced-motion: reduce) {
+  :root, [data-h2t-theme] {
+    --h2t-duration-feedback: 0ms;
+    --h2t-duration-enter: 0ms;
+    --h2t-duration-state: 0ms;
+    --h2t-motion-enabled: 0;
+  }
+}

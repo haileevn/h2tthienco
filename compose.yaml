@@ -1,0 +1,29 @@
+services:
+  thienco:
+    build:
+      context: .
+      args:
+        H2T_ENABLE_EMBEDDINGS: ${H2T_ENABLE_EMBEDDINGS:-0}
+    ports:
+      - '8000:8000'
+    volumes:
+      - thienco-data:/app/data
+    environment:
+      H2T_AI_DAILY_LIMIT: ${H2T_AI_DAILY_LIMIT:-20}
+      H2T_ENGINE_DAILY_LIMIT: ${H2T_ENGINE_DAILY_LIMIT:-120}
+      H2T_EMBEDDING_MODEL_PATH: ${H2T_EMBEDDING_MODEL_PATH:-}
+      H2T_DB_PATH: /app/data/cloud.sqlite3
+      H2T_INVITE_CODE: ${H2T_INVITE_CODE:-}
+      H2T_ADMIN_EMAIL: ${H2T_ADMIN_EMAIL:-}
+      H2T_COOKIE_SECURE: ${H2T_COOKIE_SECURE:-1}
+      AI_API_KEY: ${AI_API_KEY:-}
+      AI_MODEL: ${AI_MODEL:-}
+      AI_BASE_URL: ${AI_BASE_URL:-https://api.openai.com/v1}
+      AI_ACCESS_TOKEN: ${AI_ACCESS_TOKEN:-}
+      AI_SECONDARY_BASE_URL: ${AI_SECONDARY_BASE_URL:-https://api.openai.com/v1}
+      AI_SECONDARY_API_KEY: ${AI_SECONDARY_API_KEY:-}
+      AI_SECONDARY_MODEL: ${AI_SECONDARY_MODEL:-}
+      AI_CACHE: ${AI_CACHE:-0}
+
+volumes:
+  thienco-data:

@@ -1,0 +1,227 @@
+[
+  {
+    "id": "TC-001",
+    "mode": "tuvi",
+    "title": "Tử Vi",
+    "aliases": "紫微|tu vi",
+    "body": "Một trong 14 chính tinh. Ý nghĩa biểu tượng thường gắn với vai trò chủ đạo; luận giải phải xét cung, sao đi cùng và trường phái.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-002",
+    "mode": "tuvi",
+    "title": "Thiên Phủ",
+    "aliases": "天府|thien phu",
+    "body": "Chính tinh thường gắn với hình tượng kho tàng, quản lý và tích lũy trong văn hóa Tử Vi.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-003",
+    "mode": "tuvi",
+    "title": "Thiên Cơ",
+    "aliases": "天機|天机|thien co",
+    "body": "Chính tinh mang hình tượng mưu lược, sự biến đổi và tính linh hoạt theo lối luận truyền thống.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-004",
+    "mode": "tuvi",
+    "title": "Thái Dương",
+    "aliases": "太陽|太阳|thai duong",
+    "body": "Chính tinh mang biểu tượng mặt trời; cách diễn giải thay đổi theo vị trí cung và tổ hợp sao.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-005",
+    "mode": "tuvi",
+    "title": "Thái Âm",
+    "aliases": "太陰|太阴|thai am",
+    "body": "Chính tinh mang biểu tượng mặt trăng, thường được luận cùng trạng thái và vị trí trong bàn.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-006",
+    "mode": "tuvi",
+    "title": "Vũ Khúc",
+    "aliases": "武曲|vu khuc",
+    "body": "Chính tinh thường gắn với biểu tượng thực hành, quản lý tài vật trong cách luận cổ truyền.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-007",
+    "mode": "tuvi",
+    "title": "Thiên Đồng",
+    "aliases": "天同|thien dong",
+    "body": "Chính tinh thường gắn với hình tượng hòa thuận, hưởng thụ; không suy ra tính cách thực tế chỉ từ sao.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-008",
+    "mode": "tuvi",
+    "title": "Liêm Trinh",
+    "aliases": "廉貞|廉贞|liem trinh",
+    "body": "Chính tinh có nhiều cách diễn giải tùy tổ hợp và vị trí; không có ý nghĩa tốt xấu cố định.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-009",
+    "mode": "tuvi",
+    "title": "Tham Lang",
+    "aliases": "貪狼|贪狼|tham lang",
+    "body": "Chính tinh thường gắn với ham muốn và giao tiếp trong biểu tượng học Tử Vi.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-010",
+    "mode": "tuvi",
+    "title": "Cự Môn",
+    "aliases": "巨門|巨门|cu mon",
+    "body": "Chính tinh thường được liên hệ với ngôn ngữ, tranh luận trong cách luận truyền thống.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-011",
+    "mode": "tuvi",
+    "title": "Thiên Tướng",
+    "aliases": "天相|thien tuong",
+    "body": "Chính tinh thường mang hình tượng hỗ trợ, điều phối và trật tự.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-012",
+    "mode": "tuvi",
+    "title": "Thiên Lương",
+    "aliases": "天梁|thien luong",
+    "body": "Chính tinh thường mang hình tượng bảo hộ và nguyên tắc.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-013",
+    "mode": "tuvi",
+    "title": "Thất Sát",
+    "aliases": "七殺|七杀|that sat",
+    "body": "Chính tinh thường gắn với quyết đoán và biến động trong biểu tượng truyền thống.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-014",
+    "mode": "tuvi",
+    "title": "Phá Quân",
+    "aliases": "破軍|破军|pha quan",
+    "body": "Chính tinh thường gắn với thay đổi và phá bỏ cấu trúc cũ.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-015",
+    "mode": "tuvi",
+    "title": "Tứ hóa",
+    "aliases": "四化|hoa loc|hoa quyen|hoa khoa|hoa ky",
+    "body": "Bốn hóa là Hóa Lộc, Hóa Quyền, Hóa Khoa và Hóa Kỵ. Bảng gán sao có thể khác theo trường phái.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-016",
+    "mode": "tuvi",
+    "title": "Tam phương Tứ chính",
+    "aliases": "三方四正|tam phuong tu chinh",
+    "body": "Xét cung đang luận, hai cung tam hợp và cung đối diện; không tách một cung khỏi các liên hệ.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-017",
+    "mode": "battu",
+    "title": "Tứ trụ",
+    "aliases": "四柱|tu tru|bat tu",
+    "body": "Bốn trụ năm, tháng, ngày, giờ; mỗi trụ gồm một thiên can và một địa chi.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-018",
+    "mode": "battu",
+    "title": "Nhật chủ",
+    "aliases": "日主|nhat chu",
+    "body": "Thiên can trụ ngày, dùng làm mốc để xét các quan hệ trong Bát Tự.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-019",
+    "mode": "battu",
+    "title": "Thập thần",
+    "aliases": "十神|thap than",
+    "body": "Mười nhóm quan hệ giữa nhật chủ và các can theo ngũ hành và âm dương.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-020",
+    "mode": "battu",
+    "title": "Ngũ hành",
+    "aliases": "五行|ngu hanh",
+    "body": "Kim, Mộc, Thủy, Hỏa, Thổ là hệ phân loại truyền thống với quan hệ sinh và khắc.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-021",
+    "mode": "battu",
+    "title": "Dụng thần",
+    "aliases": "用神|dung than",
+    "body": "Khái niệm chọn yếu tố có vai trò điều hòa theo phương pháp luận; các trường phái không nhất thiết đồng thuận.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-022",
+    "mode": "kymon",
+    "title": "Cửu cung",
+    "aliases": "九宮|九宫|cuu cung",
+    "body": "Bàn Kỳ Môn thường bố trí theo chín cung của Lạc Thư.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-023",
+    "mode": "kymon",
+    "title": "Bát môn",
+    "aliases": "八門|八门|bat mon",
+    "body": "Tám môn gồm Hưu, Sinh, Thương, Đỗ, Cảnh, Tử, Kinh, Khai.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-024",
+    "mode": "kymon",
+    "title": "Cửu tinh",
+    "aliases": "九星|cuu tinh",
+    "body": "Chín sao trong cấu trúc bàn Kỳ Môn, cần xét cùng cung và môn.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  },
+  {
+    "id": "TC-025",
+    "mode": "kymon",
+    "title": "Âm độn và Dương độn",
+    "aliases": "陰遁|陽遁|阴遁|阳遁|am don|duong don",
+    "body": "Hai cách bố trí bàn theo quy tắc lịch pháp của phương pháp Kỳ Môn; cần xác định quy ước engine.",
+    "source": "Biên soạn khái niệm H2T; chưa thẩm định chuyên gia",
+    "reference": "https://github.com/fanzr-arch/numerologist_skills"
+  }
+]

@@ -1,0 +1,10 @@
+'use strict';
+const $=id=>document.getElementById(id), form=$('form');let current=null, busy=false;
+if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light');$('theme').onclick=()=>{document.documentElement.classList.toggle('light');localStorage.setItem('theme',document.documentElement.classList.contains('light')?'light':'dark')};
+const root='/api/knowledge-pro/documents';
+async function api(path='',options={}){const r=await fetch(root+path,options);const j=await r.json();if(!r.ok)throw Error(typeof j.detail==='string'?j.detail:'Yêu cầu không hợp lệ');return j}
+function edit(d=null){current=d?.id||null;form.reset();$('heading').textContent=d?'Chỉnh sửa tài liệu':'Tài liệu mới';$('delete').hidden=!d;if(d){for(const k of ['title','mode','aliases','body','source','reference','license'])form.elements[k].value=d[k];form.elements.published.checked=!!d.published;}}
+async function load(){try{const j=await api();$('work').hidden=false;$('items').replaceChildren();for(const d of j.items){const div=document.createElement('div');div.className='item';const b=document.createElement('button');b.textContent=d.title;b.onclick=()=>edit(d);const s=document.createElement('span');s.textContent=(d.published?'Đã xuất bản':'Bản nháp')+' · '+d.license;div.append(b,s);$('items').append(div)}$('status').textContent=j.items.length+' tài liệu bổ sung';}catch(e){$('status').textContent=e.message}}
+$('new').onclick=()=>edit();$('refresh').onclick=load;
+form.onsubmit=async e=>{e.preventDefault();if(busy)return;busy=true;const data=Object.fromEntries(new FormData(form));for(const k of ['rights_confirmed','published'])data[k]=form.elements[k].checked;try{await api(current?'/'+current:'',{method:current?'PUT':'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});edit();await load();$('status').textContent+=' · Đã lưu';}catch(e){$('status').textContent=e.message}finally{busy=false}};
+$('delete').onclick=async()=>{if(!current||busy||!confirm('Xóa tài liệu này?'))return;busy=true;try{await api('/'+current,{method:'DELETE'});edit();await load()}catch(e){$('status').textContent=e.message}finally{busy=false}};load();
