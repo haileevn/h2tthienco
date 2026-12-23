@@ -4,8 +4,8 @@ services:
       context: .
       args:
         H2T_ENABLE_EMBEDDINGS: ${H2T_ENABLE_EMBEDDINGS:-0}
-    ports:
-      - '8000:8000'
+    expose:
+      - '8000'
     volumes:
       - thienco-data:/app/data
     environment:
